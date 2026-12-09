@@ -1,0 +1,28 @@
+# Local financial data, personal config & statements (never commit)
+finance.db
+finance.db-wal
+finance.db-shm
+config.json
+.telegram_offset
+.telegram_offset.tmp
+statements/
+*.pdf
+*.csv
+*.ofx
+*.qfx
+.env
+.env.*
+secrets/
+app-logo.png
+*.zip
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

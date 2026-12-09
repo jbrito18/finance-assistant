@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-assistant"
+version = "2.0.0"
+description = "Local SQLite personal finance ledger, SimpleFIN Bridge sync, payment reminders, and two-way Telegram assistant."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+finance-ledger = "finance.cli:main"
+finance-telegram = "finance.telegram.cli:main"
+finance-agent-notify = "finance.hooks.agent_notify:main"
+
+[tool.setuptools.packages.find]
+include = ["finance*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

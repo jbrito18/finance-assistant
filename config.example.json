@@ -1,0 +1,18 @@
+{
+  "assistant_owner": "Personal",
+  "stale_account_days": 2,
+  "imessage_fallback_script": null,
+  "extra_school_hints": ["university"],
+  "extra_work_hints": ["acme"],
+  "extra_personal_hints": [],
+  "notify_projects": [
+    {
+      "label": "My Web App",
+      "hints": ["my-web-app"]
+    },
+    {
+      "label": "My Mobile App",
+      "hints": ["my-mobile-app"]
+    }
+  ]
+}
